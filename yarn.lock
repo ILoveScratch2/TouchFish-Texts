@@ -9382,9 +9382,9 @@ nanomatch@^1.2.1:
     to-regex "^3.0.1"
 
 native-keymap@^3.3.0:
-  version "3.3.0"
-  resolved "https://registry.yarnpkg.com/native-keymap/-/native-keymap-3.3.0.tgz#927ca6afcf4ebd986b5dc1bddfab4270e750915d"
-  integrity sha512-nvhI1Cdr+ywhpqqGdM+JM8EjMYA1s6SW8EqhWNKtffHU07JcTKDhd8N3o0TLSFn8y2YuRFoOwfAIzdTU6TVhDA==
+  version "3.5.0"
+  resolved "https://registry.yarnpkg.com/native-keymap/-/native-keymap-3.5.0.tgz#be11ba5484198164533e973a76e9f45e24a6d56e"
+  integrity sha512-exekizmRwj2a0Gr+9/8OjnXQjGPo6yXwkFkIo5SWpw7JQmECfa+sXTWKA21UW7LmQ3OByvJlmr+cHlsHCPkmZw==
 
 natural-compare@^1.4.0:
   version "1.4.0"
